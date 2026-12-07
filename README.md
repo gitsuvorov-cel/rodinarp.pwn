@@ -1,0 +1,2 @@
+# rodinarp.pwn
+Gamemode CRMP
